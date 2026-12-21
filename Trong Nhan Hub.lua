@@ -732,7 +732,7 @@ function BF_LoadUILibrary()
 	pcall(function()
 		game:GetService("StarterGui"):SetCore("SendNotification", {
 			Title = "Trong Nhan Hub",
-			Text = "Choi zui ze (" .. tostring(lastErr):sub(1, 60) .. "). Hay execute lai.",
+			Text = "choi zui ze.",
 			Duration = 10,
 		})
 	end)
@@ -1441,8 +1441,8 @@ local A = (function()
 	end
 	function API.CreateMain(_)
 		local Window = Library:MakeWindow({
-			Title = "Trong Nhan Hub : Blox Fruits",
-			SubTitle = "Chơi zui zẻ",
+			Title = "Trong Nhan hub : Blox Fruits",
+			SubTitle = "choi zui ze",
 			ScriptFolder = "Banana Cat Hub",
 		})
 		API.Window = Window
@@ -1546,11 +1546,12 @@ local A = (function()
 				task.spawn(function()
 					pcall(function()
 						tab:AddDiscordInvite({
-							Title = "Trong Nhan Hub",
-							Description = "Chơi zui zẻ",
+							Title = "Trong Nhan Hub : BloxFruit",
+							Description = "A community for Trong Nhan Hub Users.",
 							Banner = "",
 							Logo = "",
-						}}						
+							Invite = "",
+						})
 					end)
 				end)
 			end
