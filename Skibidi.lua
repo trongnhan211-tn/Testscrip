@@ -7875,7 +7875,7 @@ spawn(function()
             if getgenv().Aimbot and getgenv().SelectPlayer then
                 local player = game.Players:FindFirstChild(getgenv().SelectPlayer)
                 local localPlayer = game.Players.LocalPlayer
-                localendaracter = localPlayer.Character
+                local character = localPlayer.Character
                 local tool = character and character:FindFirstChildOfClass("Tool")
                 if player and player.Character and tool then
                     local remoteEvent = tool:FindFirstChild("RemoteEvent")
@@ -8068,7 +8068,7 @@ ImageLabel.BackgroundTransparency = 1
 ImageLabel.BorderSizePixel = 1
 ImageLabel.BorderColor3 = Color3.fromRGB(27, 42, 53)
 ImageLabel.ImageColor3 = Color3.fromRGB(255, 255, 255)
-ImageLabel.Image = "http://www.roblox.com/asset/?id= 137270406093608"
+ImageLabel.Image = "http://www.roblox.com/asset/?id= 133499463546777"
 
 UICorner.CornerRadius = UDim.new(1, 0)
 UICorner.Parent = Frame
