@@ -1441,8 +1441,8 @@ local A = (function()
 	end
 	function API.CreateMain(_)
 		local Window = Library:MakeWindow({
-			Title = "ToshiroXzk hub : Blox Fruits",
-			SubTitle = "Realskira",
+			Title = "Trong Nhan Hub : Blox Fruits",
+			SubTitle = "Chơi zui zẻ",
 			ScriptFolder = "Banana Cat Hub",
 		})
 		API.Window = Window
@@ -1546,12 +1546,11 @@ local A = (function()
 				task.spawn(function()
 					pcall(function()
 						tab:AddDiscordInvite({
-							Title = "ToshiroXzk hub : Community",
-							Description = "A community for ToshiroXzk Hub Users -- official scripts, updates, and suport in one place.",
+							Title = "Trong Nhan Hub",
+							Description = "Chơi zui zẻ",
 							Banner = "",
 							Logo = "",
-							Invite = "https://discord.gg/HBVNe9WmDa",
-						})
+						}}						
 					end)
 				end)
 			end
