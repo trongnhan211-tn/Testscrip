@@ -1934,6 +1934,15 @@ local Tabs = {
 }
 
 
+Tabs.Discord:AddDiscordInvite({
+	Title = "Redz Hub | Community",
+	Description = "Join our discord community to receive Information about the next update, leaks, and Information about Blox Fruits!",
+	Banner = "rbxassetid://17382040552", 
+	Logo = "",
+	Invite = "https://discord.gg/jA2kMmK2z9",
+	Members = 99999, 
+	Online = 99999, 
+})
 
 
 function UpdateOS()
@@ -2141,7 +2150,7 @@ Tabs.Main:AddSection("Main Farm")
 Tabs.Main:AddToggle({
     Name = "Auto Farm Level",
     Description = "",
-    Default = false,
+    Default = true,
     Callback = function(Value)
         getgenv().BananaSettings.SelectMethodFarm = "Level Farm"
         getgenv().BananaSettings.StartFarm = Value
@@ -2343,7 +2352,7 @@ local bone = Tabs.Main:AddToggle({
 
 -- [ADDED] Auto Farm Level from BananaCat Hub - placed above Farm Bone
 -- [REWORK] GUI quest check + quest info + spawn flying: port tu BananaCat.lua
-getgenv().AutoFarmLevel_Banana = false
+getgenv().AutoFarmLevel_Banana = true
 getgenv().NameMobQuest_Banana = ""
 getgenv().NameQuest_Banana = ""
 getgenv().IDQuest_Banana = 0
@@ -2685,7 +2694,7 @@ do
 
     --==================== VONG FARM LEVEL DUY NHAT ====================
     local staleSince, lastAbandon = nil, 0
-    local needLift = false   -- true sau khi da toi 1 spawn point ma van chua co mob
+    local needLift = true   -- true sau khi da toi 1 spawn point ma van chua co mob
 
     task.spawn(function()
         while true do
