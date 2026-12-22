@@ -4595,7 +4595,7 @@ SectionLocalPlayerMain.CreateButton({ Title = "Show Item" }, function()
 				if type(V) == "string" then
 					l.Image = V
 				else
-					l.Image = "rbxassetid://9945562382"
+					l.Image = "rbxassetid://102638704488433"
 					l.ImageRectSize = Vector2.new(100, 100)
 					l.ImageRectOffset = V * 100
 				end
