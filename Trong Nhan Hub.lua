@@ -2201,7 +2201,7 @@ local Minimizer = Window:NewMinimizer({
 })
 
 local MobileButton = Minimizer:CreateMobileMinimizer({
-    Image = "rbxassetid:// 102638704488433",
+    Image = "rbxassetid://102638704488433",
     BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 })
 
