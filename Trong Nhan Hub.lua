@@ -2187,7 +2187,7 @@ end
 
 local Window = Library:MakeWindow({
     Title = "Trong Nhan Hub",
-    SubTitle = "by Trong Nhan",
+    SubTitle = "by Trng Nhan",
     ScriptFolder = "Trong Nhan Hub"
 })
 
@@ -2201,11 +2201,12 @@ local Minimizer = Window:NewMinimizer({
 })
 
 local MobileButton = Minimizer:CreateMobileMinimizer({
-    Image = "rbxassetid://102638704488433",
+    Image = "rbxassetid://93449356170127",
     BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 })
 
-local Tabs = {    
+local Tabs = {
+    Discord   = Window:MakeTab({ Title = "Discord" }),
     Shop      = Window:MakeTab({ Title = "Shop" }),
     Farm      = Window:MakeTab({ Title = "Farm" }),
     Setting   = Window:MakeTab({ Title = "Setting" }),
@@ -2416,7 +2417,7 @@ Tabs.Discord:AddSection("Discord")
 
 Tabs.Discord:AddDiscordInvite({
     Title = "Trong Nhan Hub",
-    Description = "A community for Bacon Hub Users -- official scripts, updates, and suport in one place.",
+    Description = "A community for Trong Nhan Hub Users -- official scripts, updates, and suport in one place.",
     Banner = "rbxassetid://93449356170127",
     Logo = "rbxassetid://93449356170127",
     Invite = "https://discord.gg/RMUu9JaFqZ",
